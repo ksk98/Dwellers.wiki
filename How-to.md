@@ -1,5 +1,3 @@
-## How to ...
-
 ### How to launch
 Just run [main.exe](dist/main.exe).
 It may occur that the executable will be out of date.
